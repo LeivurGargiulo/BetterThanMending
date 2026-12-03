@@ -1,0 +1,7 @@
+{
+  "betterthanmending.config.title": "BetterThanMending",
+  "betterthanmending.config.xp_per_click": "XP per click: %s",
+  "betterthanmending.config.min_xp_left": "Keep at least XP: %s",
+  "betterthanmending.config.cap_to_needed": "Only spend XP needed: %s",
+  "betterthanmending.config.require_sneak": "Require sneaking: %s"
+}

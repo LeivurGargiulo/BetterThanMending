@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "betterthanmending",
+  "version": "${version}",
+  "name": "BetterThanMending",
+  "description": "Repair mending items by sneak + right-click, draining XP. Fork: faster repair with fewer clicks, configurable via Mod Menu.",
+  "authors": ["Legobmw99", "Leivur Gargiulo (fork)"],
+  "icon": "logo.png",
+  "contact": {
+    "sources": "https://github.com/LeivurGargiulo/BetterThanMending",
+    "issues": "https://github.com/LeivurGargiulo/BetterThanMending/issues"
+  },
+  "license": "GPL-3.0-only",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.legobmw99.BetterThanMending.BetterThanMending"],
+    "modmenu": ["com.legobmw99.BetterThanMending.client.ModMenuIntegration"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.3-",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": { "modmenu": "*" }
+}
