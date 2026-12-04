@@ -1,7 +1,7 @@
 {
   "betterthanmending.config.title": "BetterThanMending",
-  "betterthanmending.config.xp_per_click": "XP por clic: %s",
-  "betterthanmending.config.min_xp_left": "Dejar al menos XP: %s",
-  "betterthanmending.config.cap_to_needed": "Gastar solo el XP necesario: %s",
-  "betterthanmending.config.require_sneak": "Requiere agacharse: %s"
+  "betterthanmending.config.xp_per_click": "XP por clic",
+  "betterthanmending.config.min_xp_left": "Dejar al menos XP",
+  "betterthanmending.config.cap_to_needed": "Gastar solo el XP necesario",
+  "betterthanmending.config.require_sneak": "Requiere agacharse"
 }
