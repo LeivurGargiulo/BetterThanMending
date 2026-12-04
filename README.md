@@ -8,7 +8,7 @@ BetterThanMending 2.3.0
 
 A simple mod to improve Mending: sneak + right-click an item with Mending to repair it, draining your XP.
 
-**Requires [LeivurUI](https://github.com/LeivurGargiulo/LeivurUI)** (shared GUI library) next to this mod in `mods/`. To build from source, put `leivurui-<version>+26.3.jar` (built from the LeivurUI repo) in `libs/`.
+**Recommends [LeivurUI](https://github.com/LeivurGargiulo/LeivurUI)** (shared GUI library) on the client for the settings screen. Not needed on a server. To build from source, put `leivurui-<version>+26.3.jar` (built from the LeivurUI repo) in `libs/`.
 
 ## Fork changes (3.0.0, Fabric 26.3 only)
 - Repairs up to **40 XP per click** (was 2, or 20 on the fast track) and, by default, spends only what the item needs, so one click can finish the job. Holding right-click keeps repeating.
